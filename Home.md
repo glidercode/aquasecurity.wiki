@@ -6,7 +6,7 @@
 - Kube Hunter: https://github.com/aquasecurity/kube-hunter
 - Kube Bench: https://github.com/aquasecurity/kube-bench
 
-# Kube Hunter (Kubernetes penetration test tool)
+# Kube Hunter
 1. Install
 `minikube kubectl -- create -f https://raw.githubusercontent.com/aquasecurity/kube-hunter/main/job.yaml`
 2. Test
